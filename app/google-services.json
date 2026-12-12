@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "889843637147",
+    "project_id": "vasu-traders-1aa66",
+    "storage_bucket": "vasu-traders-1aa66.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889843637147:android:44fa21d193884016931f3e",
+        "android_client_info": {
+          "package_name": "com.vasutraders"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxHNRLx5zWFY2EHBrLuV41JCpL1L2X40s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
